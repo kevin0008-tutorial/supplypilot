@@ -22,3 +22,8 @@ class HealthResponse(BaseModel):
 def health() -> HealthResponse:
     """健康检查：服务活着就返回 ok。"""
     return HealthResponse(status="ok", version=app.version)
+
+#song's testing
+@app.get("/ping")
+def ping():
+    return {"message": "pong"}
